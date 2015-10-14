@@ -2,11 +2,14 @@
 
 #### Introduction and Acknowledgement
 This work is funded by National Institutes of Health(R41CA192446).
+
 Author: Yuting Zhao, INP Toulouse - ENSEEIHT
+
+
 Contact: yuting.zhao@outlook.com
 
 #### Module Description
-The Smart Template module can establish the communication connection with the Smart Template Robot device which produced by Surgical Planning Laboratory at Brigham and Women's Hospital and Physical Sciences Inc. Another feature for this module is to determine the angulated needle insertion planning path for prostate biopsy. The users can configure the connection settings and use template configuration file formatted in CSV (! ONLY support 2 types of template now).
+The Smart Template module can establish the communication connection with the Smart Template Robot device which produced by Surgical Planning Laboratory at Brigham and Women's Hospital and Physical Sciences Inc. Another feature for this module is to determine the angulated needle insertion planning path for prostate biopsy. The users can configure the connection settings and use template configuration file formatted in CSV (!!! ONLY support 2 types of template now).
 
 #### Use Cases
 N/A
@@ -32,7 +35,7 @@ From the Modules menu, go to "IGT" -> "Smart Template", the panel of the module 
 First, set up the configurations in "Configuration":
 * Hostname: the default value is "localhost", you can change it with IP address;
 * Port Number: the default value is "10000";
-* Choose "14*7 Old template"; (!!! TODO: update the controller part to be available for the 9*7 New template)
+* Choose "14\*7 Old template"; (!!! TODO: update the controller part to be available for the 9\*7 New template)
 * Template Config File: Click the button next to the text input, and choose the "ProstateTemplate.csv" which is in the Config folder in the source.
 
 If you check the option "Show Template" in "SNRMRRobot Controller" panel, you will see the model in the 3D viewer.
