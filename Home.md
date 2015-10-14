@@ -1,7 +1,7 @@
 ### Welcome to the Smart-Template-v2.0 wiki!
 
 #### Introduction and Acknowledgement
-
+This work is funded by National Institutes of Health(R41CA192446).
 Author: Yuting Zhao, INP Toulouse - ENSEEIHT
 Contact: yuting.zhao@outlook.com
 
@@ -30,9 +30,9 @@ ProstateTemplate.csv (Example template configuration file)
 From the Modules menu, go to "IGT" -> "Smart Template", the panel of the module looks:
 
 First, set up the configurations in "Configuration":
-* Hostname: the default value is "localhost", you can change it with IP address
-* Port Number: the default value is "10000"
-* Choose the "14*7 Old template" (!!! TODO: update the controller part to be available for the 9*7 New template)
+* Hostname: the default value is "localhost", you can change it with IP address;
+* Port Number: the default value is "10000";
+* Choose "14*7 Old template"; (!!! TODO: update the controller part to be available for the 9*7 New template)
 * Template Config File: Click the button next to the text input, and choose the "ProstateTemplate.csv" which is in the Config folder in the source.
 
 If you check the option "Show Template" in "SNRMRRobot Controller" panel, you will see the model in the 3D viewer.
@@ -66,6 +66,5 @@ N/A
 
 #### Information for Developers
 N/A
-
 
 
