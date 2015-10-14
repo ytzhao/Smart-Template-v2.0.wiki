@@ -20,6 +20,11 @@ This module is not available in Slicer Extension. Please obtain the source code 
 
 1. Start 3D Slicer
 2. Select "Edit" in the top menu bar -> "Application Settings"
+
+
+![](https://github.com/ytzhao/Smart-Template-v2.0/blob/images_wiki/images_wiki/edit.png)
+
+
 3. Select "Modules" on the left side of the pop-up settings window
 4. In the "Additional module paths" section, click ">>" -> "Add" -> Choose your source code path
 5. Click "OK" to save the changes in the settings
@@ -71,5 +76,4 @@ N/A
 
 #### Information for Developers
 N/A
-
 
