@@ -25,10 +25,12 @@ This module is not available in Slicer Extension. Please obtain the source code 
 5. Click "OK" to save the changes in the settings
 6. Restart 3D Slicer 
 
+===
 ###### EXAMPLE DATA
 Example template data is in the downloaded folder "Config". This file includes:
 ProstateTemplate.csv (Example template configuration file)
 
+===
 ###### STEP BY STEP INSTRUCTION
 From the Modules menu, go to "IGT" -> "Smart Template", the panel of the module looks:
 
