@@ -41,6 +41,20 @@ Then, establish the connection with the Smart Template device. Open the port at 
 
 Next, do Z-frame registration, click the button "Registration", the module will automatically send out the registration matrix to the robot controller software (!!! TODO: now the default registration matrix is identity matrix). If the robot controller software successfully receives the registration matrix, it will send back the registration time to 3D Slicer. The time will be displayed in "Registration time" as below:
 
+You can set the targets by using Markups, then the targets group can be selected in the pop-up "Select a MarkupsFiducial" menu.
+
+The top table lists all the MarkupsFiducial targets with "Name", "Hole", "Depth(mm)", "Position(RAS)".
+
+Choose one of the targets from the list table and then set up the "Number of Optional Path", the default value for the optional path is 1.
+
+Click "Generate Path" button, the module automatically generates the planning insertion path and lists the results in the bottom table.
+
+If you choose one of the optional paths from the table, you will see the chosen path is highlighted with XXXXX color in 2D/3D viewer.
+
+Then, if you choose the path from the bottom list, click "Send Target" button, a pop-up window will show up to ask you for a double check with the path information. 
+
+By clicking the "Disconnect" button, the communication with the Smart Template device will disconnect. (!!! TODO: reconnect)
+
 #### Panels and their use
 N/A
 
