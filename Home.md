@@ -6,7 +6,7 @@ Author: Yuting Zhao, INP Toulouse - ENSEEIHT
 Contact: yuting.zhao@outlook.com
 
 #### Module Description
-The Smart Template module can establish the communication connection with the Smart Template Robot device which produced by Surgical Planning Laboratory at Brigham and Women's Hospital and Physical Sciences Inc. Another feature for this module is to determine the angulated needle insertion planning path for prostate biopsy. The users can configure the connection settings and use template configuration file formatted in CSV (ONLY support 2 types of template now!).
+The Smart Template module can establish the communication connection with the Smart Template Robot device which produced by Surgical Planning Laboratory at Brigham and Women's Hospital and Physical Sciences Inc. Another feature for this module is to determine the angulated needle insertion planning path for prostate biopsy. The users can configure the connection settings and use template configuration file formatted in CSV (! ONLY support 2 types of template now).
 
 #### Use Cases
 N/A
@@ -41,8 +41,17 @@ Then, establish the connection with the Smart Template device. Open the port at 
 
 Next, do Z-frame registration, click the button "Registration", the module will automatically send out the registration matrix to the robot controller software (!!! TODO: now the default registration matrix is identity matrix). If the robot controller software successfully receives the registration matrix, it will send back the registration time to 3D Slicer. The time will be displayed in "Registration time" as below:
 
+#### Panels and their use
+N/A
 
+#### Similar Modules
+N/A
 
+#### References
+N/A
+
+#### Information for Developers
+N/A
 
 
 
