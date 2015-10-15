@@ -1,5 +1,3 @@
-### Welcome to the Smart-Template-v2.0 wiki!
-
 #### Introduction and Acknowledgement
 This work is funded by National Institutes of Health (R41CA192446).
 
